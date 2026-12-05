@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "customcrosshair",
+  "version": "1.0.0",
+  "name": "Custom Crosshair",
+  "description": "Custom crosshair mod for Fabric 1.21.11",
+  "authors": [
+    "Hewichiki"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.customcrosshair.client.CustomCrosshairClient"
+    ]
+  },
+  "mixins": [
+    "customcrosshair.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
